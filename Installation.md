@@ -29,6 +29,7 @@ These are all safe, free, and open-source software created by either professiona
 
 ## 3. Add Your Microsoft Account
 * Once at your launcher's main menu go to the top-right corner to `Accounts` and left-click and choose `Manage Accounts`. You should be presented with the add accounts screen and from here you can click `Add Microsoft`; then follow the prompted instructions.
+
 ![image](https://github.com/scotus-1/fcsp/assets/43485241/5766595c-2811-43ff-9a15-07e736fec8ba)
 
 ## 4. Add the fcsp or fcsp++ Instance
