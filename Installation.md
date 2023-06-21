@@ -27,7 +27,15 @@ These are all safe, free, and open-source software created by either professiona
 
 ![image](https://github.com/scotus-1/fcsp/assets/43485241/ed40ee7e-4526-4ee8-b10c-170dc06a4b4b)
 
-## 3. Once at your launcher's main menu go to the top-right corner to Accounts and left-click and choose Manage Accounts. You should be presented with the add accounts screen and from here you can click Add Microsoft; then follow the prompted instructions.
-Finally, exit out of the accounts by pressing Close in the bottom-left; then click Add Instance in the top-left corner and click Import from zip on the left sidebar of the pop-up window. Copy and paste "https://github.com/scotus-1/fcsp/raw/fcsp%2B%2B/fcsp%2B%2B.zip" into the provided field and then click ok.
-Double click on the new instance fscp++ or something else if you gave it a different name and you should be all set!
- (edited)
+## 3. Add Your Microsoft Account
+* Once at your launcher's main menu go to the top-right corner to `Accounts` and left-click and choose `Manage Accounts`. You should be presented with the add accounts screen and from here you can click `Add Microsoft`; then follow the prompted instructions.
+![image](https://github.com/scotus-1/fcsp/assets/43485241/5766595c-2811-43ff-9a15-07e736fec8ba)
+
+## 4. Add the fcsp or fcsp++ Instance
+ * Finally, exit out of the accounts screen by pressing `Close` in the bottom-right; then click `Add Instance` in the top-left corner and click Import from zip on the left sidebar of the pop-up window. 
+
+      * _For fcsp++,_ copy and paste "https://github.com/scotus-1/fcsp/raw/fcsp%2B%2B/fcsp%2B%2B.zip" into the provided field and then click ok.
+      * _For fcsp,_ copy and paste "https://github.com/scotus-1/fcsp/raw/fcsp/fcsp.zip" into the provided field and then click ok.
+![image](https://github.com/scotus-1/fcsp/assets/43485241/acb3b3e0-ad17-4d1f-aa85-5c9bbcc44a3c)
+
+## 5. Double click on the new instance fscp++ to launch!
