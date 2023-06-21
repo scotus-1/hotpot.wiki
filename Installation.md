@@ -20,9 +20,12 @@ These are all safe, free, and open-source software created by either professiona
 
      </details>
 
-## 2. Install a custom launcher by downloading and running the installer by going to their download pages (Prism is more recommended because installing new mods from distributions platforms is much easier). 
+## 2. Install a custom launcher by downloading and running the installer. 
 
 * Select your Java 17 installation and allocate maximum RAM to at least 3072MB (3GB) and preferably 4096MB (4GB),
+* **NOTE: If you followed the MacOS M1 from before**, press `Browse` and navigate to your unzipped folder then in this order jdk-17... > Contents > Home > bin. Then press and select on the `java` file
+
+![image](https://github.com/scotus-1/fcsp/assets/43485241/ed40ee7e-4526-4ee8-b10c-170dc06a4b4b)
 
 ## 3. Once at your launcher's main menu go to the top-right corner to Accounts and left-click and choose Manage Accounts. You should be presented with the add accounts screen and from here you can click Add Microsoft; then follow the prompted instructions.
 Finally, exit out of the accounts by pressing Close in the bottom-left; then click Add Instance in the top-left corner and click Import from zip on the left sidebar of the pop-up window. Copy and paste "https://github.com/scotus-1/fcsp/raw/fcsp%2B%2B/fcsp%2B%2B.zip" into the provided field and then click ok.
