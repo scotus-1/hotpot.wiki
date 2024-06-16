@@ -18,7 +18,7 @@ These are all safe, free, and open-source software created by either professiona
      <details>
      <summary>On MacOS (M1 Apple Silicon Only)</summary>
 
-     Click Other platforms and versions, then set Operating System to MacOS, and Architecture to x64, then press the tar.gz download button. Then double click the file in finder and move the unzipped folder to an accessible location.
+     Then double click the file in finder and move the unzipped folder to an accessible location.
      ![image](https://github.com/scotus-1/fcsp/assets/43485241/a2a49ddd-775d-4d1d-aec0-167eba418a85)
 
      </details>
