@@ -32,9 +32,9 @@ These are all safe, free, and open-source software created by either professiona
 
 ![image](https://github.com/scotus-1/fcsp/assets/43485241/5766595c-2811-43ff-9a15-07e736fec8ba)
 
-## 4. Add the fcsp or fcsp++ Instance
+## 4. Add the hotpot Instance
  * Finally, exit out of the accounts screen by pressing `Close` in the bottom-right; then click `Add Instance` in the top-left corner and click Import from zip on the left sidebar of the pop-up window. 
 
 - Copy paste this link: https://raw.githubusercontent.com/scotus-1/hotpot/main/hotpot.zip
 
-## 5. Double click on the new instance fscp++ to launch!
+## 5. Double click on the new instance hotpot to launch!
