@@ -1,5 +1,5 @@
 # Prerequisites:
-A Java installation of the current version (Java 17 - 1.19.2) | https://adoptium.net/
+A Java installation of the current version (Java 17 - 1.20.1) | https://adoptium.net/temurin/releases/?version=17&package=jdk
 
 PrismMC (recommended) | https://prismlauncher.org/download
 
@@ -10,7 +10,7 @@ These are all safe, free, and open-source software created by either professiona
 # Instructions: 
 
 ## 1. Install Java from the Adoptium link above for your system.
- * On Windows, clicking the big button that says Latest LTS Release works
+ * On Windows, clicking look for the Windows, x64, and press the .msi button.
  * On Linux, simply use your package manager
      <details>
      <summary>On MacOS (M1 Apple Silicon Only)</summary>
