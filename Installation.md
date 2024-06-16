@@ -1,7 +1,7 @@
 # Prerequisites:
 A Java installation of the current version (Java 17 - 1.19.2) | https://adoptium.net/
 
-PrismMC (recommended) or MultiMC | https://prismlauncher.org/download | https://multimc.org/#Download
+PrismMC (recommended) | https://prismlauncher.org/download
 
 These are all safe, free, and open-source software created by either professional companies and independent developers.
  
