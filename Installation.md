@@ -1,7 +1,7 @@
 # Prerequisites:
 A Java installation of the current version (Java 17 - 1.20.1) | 
   * Windows: https://adoptium.net/temurin/releases/?version=17&package=jdk&arch=x64&os=windows
-  * Mac (M1): https://adoptium.net/temurin/releases/?version=17&package=jdk&arch=any&os=mac
+  * Mac (M1): https://adoptium.net/temurin/releases/?version=17&package=jdk&arch=aarch64&os=mac
   * Mac (Intel): https://adoptium.net/temurin/releases/?version=17&package=jdk&arch=x64&os=mac
 
 PrismMC (recommended) | https://prismlauncher.org/download
